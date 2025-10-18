@@ -1,0 +1,16 @@
+{
+  "name": "stage-0-profile-api",
+  "version": "1.0.0",
+  "description": "Profile endpoint with cat facts",
+  "type": "module",
+  "main": "app.mjs",
+  "scripts": {
+    "start": "node app.mjs",
+    "dev": "node --watch app.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
